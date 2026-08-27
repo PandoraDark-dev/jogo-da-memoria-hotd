@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jogo da Memória - House of the Dragon</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="start-screen" class="modal-overlay">
+        <div class="modal-content">
+            <div class="dragon-banner">
+                <img src="assets/syrax.jpeg" alt="Syrax" class="banner-dragon gold-dragon">
+                <div class="vs-badge">VS</div>
+                <img src="assets/caraxes.jpeg" alt="Caraxes" class="banner-dragon silver-dragon">
+            </div>
+
+            <h1>House of the Dragon</h1>
+            <h2>Escolha os seus Campeões</h2>
+            
+            <div class="input-group">
+                <label for="p1-name-input" style="color: #f5a623;">Reivindicador do Ouro (Jogador 1):</label>
+                <input type="text" id="p1-name-input" placeholder="Ex: Rhaenyra" value="Jogador 1">
+            </div>
+
+            <div class="input-group">
+                <label for="p2-name-input" style="color: #e0e0e0;">Reivindicador da Prata (Jogador 2):</label>
+                <input type="text" id="p2-name-input" placeholder="Ex: Daemon" value="Jogador 2">
+            </div>
+
+            <button id="start-game-btn">Entrar na Batalha</button>
+        </div>
+    </div>
+
+    <header>
+        <h1>House of the Dragon</h1>
+        <h2>Disputa pelo Trono de Ferro</h2>
+        
+        <div class="turn-panel">
+            <h3 id="current-turn">Aguardando Jogadores...</h3>
+            <div id="timer-box">Tempo: <span id="timer">10</span>s</div>
+        </div>
+
+        <div class="scoreboard">
+            <div class="player-score" id="p1-panel">
+                <p><strong id="p1-display-name">Jogador 1</strong></p>
+                <p>Pares: <span id="p1-pairs">0</span></p>
+                <p>Vidas: <span id="p1-lives">3</span></p>
+                <p style="margin-top: 5px; font-size: 0.9rem; color: #aaa;">Vitórias: <span id="p1-wins">0</span></p>
+            </div>
+            <div class="player-score" id="p2-panel">
+                <p><strong id="p2-display-name">Jogador 2</strong></p>
+                <p>Pares: <span id="p2-pairs">0</span></p>
+                <p>Vidas: <span id="p2-lives">3</span></p>
+                <p style="margin-top: 5px; font-size: 0.9rem; color: #aaa;">Vitórias: <span id="p2-wins">0</span></p>
+            </div>
+        </div>
+
+        <button id="reset-btn">Reiniciar Jogo</button>
+    </header>
+
+    <main class="game-container" id="game-board">
+        </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
